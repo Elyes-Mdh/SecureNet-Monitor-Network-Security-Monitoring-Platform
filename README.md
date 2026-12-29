@@ -22,13 +22,13 @@ The project aims to:
 
 ## 🛠️ Technologies
 
-🔥 Network Security & Firewall
+### 🔥 Network Security & Firewall
 
 🧱 pfSense CE — Firewall configuration, routing, and network traffic filtering.
 
 🌐 VirtualBox — Virtual network infrastructure and virtual machine management.
 
-🔐 Identity & Access Management
+## 🔐 Identity & Access Management
 
 🪟 Windows Server 2019 — Active Directory Domain Services and DNS.
 
@@ -40,7 +40,7 @@ The project aims to:
 
 📋 Windows Event Viewer — Security event logging and auditing.
 
-🛡️ Intrusion Detection & Monitoring
+## 🛡️ Intrusion Detection & Monitoring
 
 🐧 Ubuntu — Snort IDS hosting environment.
 
@@ -48,13 +48,13 @@ The project aims to:
 
 📊 Flask — Web-based dashboard for visualizing security alerts.
 
-🧪 Security Testing
+## 🧪 Security Testing
 
 🐉 Kali Linux — Security testing and network scanning.
 
 🔎 Nmap — Network discovery and port scanning.
 
-🏗️ Network Architecture
+## 🏗️ Network Architecture
 
 The infrastructure is divided into three main security zones:
 
@@ -135,8 +135,9 @@ Flask dashboard for alert visualization.
 #  Snort IDS & Monitoring Dashboard
 
 <img width="1628" height="841" alt="Capture d&#39;écran 2026-11-15 125600" src="https://github.com/user-attachments/assets/142346bd-eda8-49a4-ade0-bd388e922c30" />
+###
 
-
+### 
 # Active Directory & AAA
 <img width="880" height="635" alt="Capture d&#39;écran 2026-12-01 090311" src="https://github.com/user-attachments/assets/97aac908-4f52-493e-a436-b5a9a9c86149" />
 
