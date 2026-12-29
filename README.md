@@ -70,65 +70,65 @@ The infrastructure is divided into three main security zones:
 
 ## 🔐 Security Features
 
-1. Firewall & Network Segmentation
+### 1. Firewall & Network Segmentation
 
-Configuration of three isolated network zones.
+- Configuration of three isolated network zones.
 
-Routing and traffic filtering through pfSense.
+- Routing and traffic filtering through pfSense.
 
-Firewall rules to control inter-zone communication.
+- Firewall rules to control inter-zone communication.
 
-Network access restrictions.
+- Network access restrictions.
 
-2. Active Directory & GPO
+### 2. Active Directory & GPO
 
-Creation of the cyber.local domain.
+- Creation of the cyber.local domain.
 
-Centralized user and group management.
+- Centralized user and group management.
 
-Password and account lockout policies.
+- Password and account lockout policies.
 
-Security policies through GPO.
+- Security policies through GPO.
 
 Guest account and SMBv1 security configuration.
 
-3. AAA — Authentication, Authorization & Accounting
+### 3. AAA — Authentication, Authorization & Accounting
 
-Authentication
+I Authentication
 
-User authentication using Active Directory accounts.
+- User authentication using Active Directory accounts.
 
-Centralized identity management.
+- Centralized identity management.
 
-Authorization
+II Authorization
 
-Security groups and NTFS permissions.
+- Security groups and NTFS permissions.
 
-SMB shared folder access control.
+- SMB shared folder access control.
 
-Least privilege implementation.
+- Least privilege implementation.
 
-Authorized and denied access tests.
+- Authorized and denied access tests.
 
-Accounting
+III Accounting
 
-Windows security auditing.
+- Windows security auditing.
 
-Monitoring successful and failed access attempts.
+- Monitoring successful and failed access attempts.
 
-Security event analysis using Event Viewer.
+- Security event analysis using Event Viewer.
 
-4. Intrusion Detection with Snort
+### 4. Intrusion Detection with Snort
 
-Snort IDS installation and configuration on Ubuntu.
+- Snort IDS installation and configuration on Ubuntu.
 
-Network traffic monitoring.
+- Network traffic monitoring.
 
-Custom detection rules for ICMP traffic and TCP SYN scans.
+- Custom detection rules for ICMP traffic and TCP SYN scans.
 
-Security alert collection.
+- Security alert collection.
 
-Flask dashboard for alert visualization.
+- Flask dashboard for alert visualization.
 
 ## 📸 Project Screenshots
 
@@ -137,10 +137,8 @@ Flask dashboard for alert visualization.
 <img width="1628" height="841" alt="Capture d&#39;écran 2026-11-15 125600" src="https://github.com/user-attachments/assets/142346bd-eda8-49a4-ade0-bd388e922c30" />
 ###
 
-### 
 # Active Directory & AAA
 <img width="880" height="635" alt="Capture d&#39;écran 2026-12-01 090311" src="https://github.com/user-attachments/assets/97aac908-4f52-493e-a436-b5a9a9c86149" />
 
-###
 
 <img width="807" height="642" alt="Capture d&#39;écran 2026-12-01 090557" src="https://github.com/user-attachments/assets/6068769f-474c-480e-8de6-580772c01d66" />
