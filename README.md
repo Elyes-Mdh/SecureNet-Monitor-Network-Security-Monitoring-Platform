@@ -135,7 +135,7 @@ III Accounting
 #  Snort IDS & Monitoring Dashboard
 
 <img width="1628" height="841" alt="Capture d&#39;écran 2026-11-15 125600" src="https://github.com/user-attachments/assets/142346bd-eda8-49a4-ade0-bd388e922c30" />
-###
+
 
 # Active Directory & AAA
 <img width="880" height="635" alt="Capture d&#39;écran 2026-12-01 090311" src="https://github.com/user-attachments/assets/97aac908-4f52-493e-a436-b5a9a9c86149" />
