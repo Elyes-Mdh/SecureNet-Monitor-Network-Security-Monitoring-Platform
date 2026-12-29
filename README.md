@@ -134,18 +134,12 @@ Flask dashboard for alert visualization.
 
 #  Snort IDS & Monitoring Dashboard
 
+<img width="1628" height="841" alt="Capture d&#39;écran 2026-11-15 125600" src="https://github.com/user-attachments/assets/142346bd-eda8-49a4-ade0-bd388e922c30" />
+
 
 # Active Directory & AAA
+<img width="880" height="635" alt="Capture d&#39;écran 2026-12-01 090311" src="https://github.com/user-attachments/assets/97aac908-4f52-493e-a436-b5a9a9c86149" />
 
-<img width="872" height="622" alt="Capture d&#39;écran 2026-11-22 101422" src="https://github.com/user-attachments/assets/2d5fc40a-9254-4ac2-8ce2-dc1e833b1304" />
+###
 
-<img width="1055" height="787" alt="Capture d&#39;écran 2026-11-22 111231" src="https://github.com/user-attachments/assets/c026d769-0e2e-47a2-beff-dfa789984135" />
-
-<img width="1017" height="771" alt="Capture d&#39;écran 2026-11-28 103409" src="https://github.com/user-attachments/assets/d7e60ba4-0cee-49a0-835a-c2afe371eaed" />
-
-<img width="615" height="382" alt="Capture d&#39;écran 2026-11-28 103455" src="https://github.com/user-attachments/assets/0499f73b-752f-44f9-b485-05ffc8e684f7" />
-
-<img width="1030" height="777" alt="Capture d&#39;écran 2026-11-28 103535" src="https://github.com/user-attachments/assets/558d015a-5619-4763-97a7-0393640bf0e6" />
-
-<img width="930" height="732" alt="Capture d&#39;écran 2026-11-28 104138" src="https://github.com/user-attachments/assets/a6b0c92c-a289-4626-a235-b7b00048b146" />
-
+<img width="807" height="642" alt="Capture d&#39;écran 2026-12-01 090557" src="https://github.com/user-attachments/assets/6068769f-474c-480e-8de6-580772c01d66" />
