@@ -1,6 +1,6 @@
-🛡️ SecureNet Monitor — Network Security & Monitoring Platform
+### 🛡️ SecureNet Monitor — Network Security & Monitoring Platform
 
-🎯 Objective
+## 🎯 Objective
 
 The main objective of this project is to design and implement a secure network infrastructure using firewall protection, network segmentation, centralized authentication, access control, and intrusion detection.
 
@@ -20,7 +20,7 @@ The project aims to:
 
 🔹 Record security events and user activities for auditing and accountability.
 
-🛠️ Technologies
+## 🛠️ Technologies
 
 🔥 Network Security & Firewall
 
@@ -64,35 +64,10 @@ The infrastructure is divided into three main security zones:
 
 🔴 VICTIMS_NET (192.168.3.0/24) — Windows Server and Windows client machines.
 
-pfSense acts as the central firewall, controlling communication between the different network zones.
-
-Virtual Machines
-
-Virtual Machine
-
-Role
-
-pfSense CE
-
-Firewall and network segmentation
-
-Windows Server 2019
-
-Active Directory and DNS
-
-Windows 10
-
-Client and resource access testing
-
-Kali Linux
-
-Security testing and Nmap scans
-
-Ubuntu
-
-Snort IDS and Flask dashboard
-
-🔐 Security Features
+### 
+<img width="687" height="662" alt="image" src="https://github.com/user-attachments/assets/6a179006-ad15-4a3b-b66e-bb38e044026c" />
+### 
+## 🔐 Security Features
 
 1. Firewall & Network Segmentation
 
@@ -154,20 +129,15 @@ Security alert collection.
 
 Flask dashboard for alert visualization.
 
-🧪 Testing & Validation
+## 📸 Project Screenshots
 
-The project includes practical security tests to validate the implemented mechanisms:
+#  Snort IDS & Monitoring Dashboard
 
-🔹 Authentication using Active Directory credentials.
 
-🔹 Authorized access to shared folders.
+# Active Directory & AAA
 
-🔹 Denied access to confidential resources.
+<img width="872" height="622" alt="Capture d&#39;écran 2026-11-22 101422" src="https://github.com/user-attachments/assets/2d5fc40a-9254-4ac2-8ce2-dc1e833b1304" />
 
-🔹 Monitoring user activities through Windows Security logs.
 
-🔹 Network scanning using Nmap.
 
-🔹 Detection of suspicious traffic using Snort.
 
-🔹 Verification of firewall filtering rules through pfSense.
